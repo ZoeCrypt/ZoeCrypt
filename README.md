@@ -2,12 +2,10 @@
 <h3 align="center">Software Developer, currently studying Computer Science and Engineering</h3>
 
 <h3 align="left">My Interests</h3>
+
   - Security
-  
   - Cryptography
-  
   - Formal Methods
-  
   - Functional Programming
 
 <h3 align="left">Languages and Tools</h3>
