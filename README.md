@@ -3,8 +3,11 @@
 
 <h3 align="left">My Interests</h3>
   - Security
+  
   - Cryptography
+  
   - Formal Methods
+  
   - Functional Programming
 
 <h3 align="left">Languages and Tools</h3>
