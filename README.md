@@ -1,7 +1,7 @@
 <h1 align="center">Hiya, I'm ZoeCrypt ✨</h1>
 <h3 align="center">Software Developer, currently studying Computer Science and Engineering</h3>
 
-My main interests are:
+<h3 align="left">My Interests</h3>
   - Security
   - Cryptography
   - Formal Methods
@@ -13,4 +13,5 @@ My main interests are:
   <a href="https://dotnet.microsoft.com/en-us/languages/csharp" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/csharp/csharp-original.svg" alt="python" width="40" height="40"/></a>
   <a href="https://www.nixos.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/nixos/nixos-original.svg" alt="nix" width="40" height="40"/></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
+  <a href="https://https://kubernetes.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/kubernetes/kubernetes-original.svg" alt="docker" width="40" height="40"/> </a>
 </p
